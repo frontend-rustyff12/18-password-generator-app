@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-BoldItalic.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-VariableFont_wght.ttf")
+    format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Italic-VariableFont_wght.ttf")
+    format("truetype-variations");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --white: #ffffff;
+  --black: #000000;
+
+  --grey-950: #08070b;
+  --grey-900: #14131b;
+  --grey-850: #18171f;
+  --grey-800: #24232c;
+  --grey-700: #54535b;
+  --grey-600: #817d92;
+  --grey-200: #e6e5ea;
+
+  --green-200: #a4ffaf;
+  --yellow-200: #f8cd65;
+  --orange-400: #fb7c58;
+  --red-500: #f64a4a;
+}
+
+.linear-gradient {
+  background: #14131b;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 19, 27, 1) 0%,
+    rgba(8, 7, 11, 1) 100%
+  );
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid red;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+h1 {
+  font-family: "JetBrains Mono";
+}
+
+/* Typeography */
+.text-preset-1 {
+  font-family: "JetBrains Mono";
+  font-size: 2rem;
+  line-height: 2.625rem;
+}
+.text-preset-2 {
+  font-family: "JetBrains Mono";
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-preset-3 {
+  font-family: "JetBrains Mono";
+  font-size: 2.375rem;
+  line-height: 1.5rem;
+}
+.text-preset-4 {
+  font-family: "JetBrains Mono";
+  font-size: 1rem;
+  line-height: 1.25remrem;
+}
